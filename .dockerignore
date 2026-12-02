@@ -1,0 +1,10 @@
+**
+!*.py
+!routes/
+!routes/*.py
+!alembic.ini
+!migrations/
+!migrations/env.py
+!migrations/versions/
+!migrations/versions/*.py
+!requirements.txt
